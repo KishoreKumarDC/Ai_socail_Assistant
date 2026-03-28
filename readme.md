@@ -91,11 +91,3 @@ transformers → HuggingFace models (BLIP)
 
 groq → Groq Cloud API client
 ---
-
-## 📦 Installation
-
-### 1️⃣ Clone the Repository
-
-```bash
-git clone <your-repo-url> https://github.com/KishoreKumarDC/Ai_socail_Assistant.git
-cd <project-folder> ai_socail_chatbot
